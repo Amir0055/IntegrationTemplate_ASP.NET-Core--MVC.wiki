@@ -12,10 +12,15 @@
 
 
 • **wwwwroot** :contient assets like (css,js ,font,image folder , ....) static files 🔢 
+
 • **Controller** : contient the list of api and each function return the rederection to view that mapping with it {in on Folder 🥇}!!
+
 • **Views** : each folder like u see the foolder [Home] must related to Controller 👍 
+
 • **Shared** : contient the reference page that extends by all the others view 💯 must all start with '_'
+
 • **program.cs** : contient midelware config
+
 > when u run it it looks like that 
 ![image](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/e7a25b01-1683-4b64-9ee6-5a3220825590)
 
