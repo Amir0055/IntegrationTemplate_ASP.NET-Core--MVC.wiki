@@ -108,15 +108,19 @@
 
 ![Capture d'écran 2024-01-22 182453](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/63e9d22d-0980-4174-961f-90f3c2c8bb6c)
 
-5. now juste rest to add the link betwen page  go back to the   <!-- header --> in _Layout.cshtml
+## Step 3: now juste rest to add the link betwen page  
+
+### 2.1 go back to the   <!-- header --> in _Layout.cshtml
+
 
 ○ i change this link code 
 
 
---html
-`<li class="nav-item">`
-`<a class="nav-link active" aria-current="page" href="index.html">Home</a>`
-`</li>`
+   ```Html 
+<li class="nav-item">
+<a class="nav-link active" aria-current="page" href="index.html">Home</a>
+</li>
+\```
 
 ○By the one in the img
 
