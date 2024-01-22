@@ -48,7 +48,7 @@
 
 > chose after Vue Razor - Vide
 
-**Repeat that to other function that u have **
+**Repeat that to other function that u have**
 
 ## Step 2: start adding the template
 
