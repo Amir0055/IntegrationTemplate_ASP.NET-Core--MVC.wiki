@@ -1,4 +1,4 @@
-### 1: create new project Web like u see in the img
+### Step 1: create new project Web like u see in the img
  
 ![image](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/79ff3a78-3713-404f-9b03-de5c8922418e)
 
@@ -27,7 +27,9 @@
 ![image](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/e7a25b01-1683-4b64-9ee6-5a3220825590)
 
 
-2. Step 2 : download temlplate for me i'm using this website for free Template [Lien](https://w3layouts.com/?s=website&post_type=product)
+### Step 2 : download temlplate 
+
+  -for me i'm using this website for free Template [Lien](https://w3layouts.com/?s=website&post_type=product)
 
 > i chose this template : [dentition Template ](https://w3layouts.com/template/dentition-a-dental-clinic-website-template/)
 
