@@ -1,3 +1,5 @@
+# Project Integration Documentation
+
 ## Step 1: create new project Web like u see in the img
  
 ![image](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/79ff3a78-3713-404f-9b03-de5c8922418e)
@@ -33,7 +35,7 @@
 
 > i chose this template : [dentition Template ](https://w3layouts.com/template/dentition-a-dental-clinic-website-template/)
 
-## 1.2 Add function selon nbr pg contient in template for me i have (Services page, home page , about page, Contact page )
+# 1.2 Add function selon nbr pg contient in template for me i have (Services page, home page , about page, Contact page )
 
 
 ![Capture d’écran (599)](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/1ff64567-53df-4638-92fd-883c7f0137a6)
@@ -48,8 +50,10 @@
 
 **Repeat that to other function that u have **
 
-4. start adding the template first we start by footer and Header 
+## Step 2: start adding the template
 
+### 2.1  We start by footer and Header
+ 
 * openning my index.html template that i download 
 
 ![image](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/73d2f1e2-f67d-4b5e-9ee1-f628b9c06054)
