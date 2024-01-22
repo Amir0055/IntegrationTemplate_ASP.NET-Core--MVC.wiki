@@ -27,13 +27,13 @@
 ![image](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/e7a25b01-1683-4b64-9ee6-5a3220825590)
 
 
-### 1.1 download temlplate 
+## 1.1 download temlplate 
 
   -for me i'm using this website for free Template [Lien](https://w3layouts.com/?s=website&post_type=product)
 
 > i chose this template : [dentition Template ](https://w3layouts.com/template/dentition-a-dental-clinic-website-template/)
 
-### 1.2 Add function selon nbr pg contient in template for me i have (Services page, home page , about page, Contact page )
+## 1.2 Add function selon nbr pg contient in template for me i have (Services page, home page , about page, Contact page )
 
 
 ![Capture d’écran (599)](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/1ff64567-53df-4638-92fd-883c7f0137a6)
