@@ -1,4 +1,5 @@
-1. Step 1 : create new project Web like u see in the img 
+### 1: create new project Web like u see in the img
+ 
 ![image](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/79ff3a78-3713-404f-9b03-de5c8922418e)
 
 ![image](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/01db7efc-a4a7-4c4f-b9d8-6f2a8e6cd975)
