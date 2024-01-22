@@ -68,7 +68,7 @@
 > passe it here 
 ![image](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/dd2a4f51-35de-4b01-90e7-6bf3917a469e)
 
-* know still we add the js/css 
+* Now still we add the js/css 
 
 ![Capture d’écran (603)](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/a4ae4ac6-2983-4106-91f2-ff8876b5820a)
 
