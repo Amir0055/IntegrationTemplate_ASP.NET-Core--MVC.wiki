@@ -6,7 +6,11 @@
 ![image](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/0f1a777a-9f0f-4649-8578-1a613ddef947)
 
 > this is the default project structure 
+
+
 ![image](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/7d7021cb-bdfe-43d8-923a-4a90adbe4782)
+
+
 • **wwwwroot** :contient assets like (css,js ,font,image folder , ....) static files 🔢 
 • **Controller** : contient the list of api and each function return the rederection to view that mapping with it {in on Folder 🥇}!!
 • **Views** : each folder like u see the foolder [Home] must related to Controller 👍 
