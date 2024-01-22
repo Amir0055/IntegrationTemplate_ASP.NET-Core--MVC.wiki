@@ -12,29 +12,29 @@
 ![image](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/7d7021cb-bdfe-43d8-923a-4a90adbe4782)
 
 
-• **wwwwroot** :contient assets like (css,js ,font,image folder , ....) static files 🔢 
+- **wwwroot:** Contains static assets such as CSS, JS, fonts, and images.
 
-• **Controller** : contient the list of api and each function return the rederection to view that mapping with it {in on Folder 🥇}!!
+- **Controllers:** Lists APIs, each function redirects to a view mapped in the corresponding folder.
 
-• **Views** : each folder like u see the foolder [Home] must related to Controller 👍 
+- **Views:** Each folder (e.g., Home) corresponds to a controller.
 
-• **Shared** : contient the reference page that extends by all the others view 💯 must all start with '_'
+- **Shared:** Contains reference pages that are extended by other views; all should start with '_'.
 
-• **program.cs** : contient midelware config
+- **program.cs:** Contains middleware configuration.
 
 > when u run it it looks like that 
 
 ![image](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/e7a25b01-1683-4b64-9ee6-5a3220825590)
 
 
-### Step 2 : download temlplate 
+### 1.1 download temlplate 
 
   -for me i'm using this website for free Template [Lien](https://w3layouts.com/?s=website&post_type=product)
 
 > i chose this template : [dentition Template ](https://w3layouts.com/template/dentition-a-dental-clinic-website-template/)
 
+### 1.2 Add function selon nbr pg contient in template for me i have (Services page, home page , about page, Contact page )
 
-3. Step 3 : add function selon nbr pg contient in template for me i have (Services page, home page , about page, Contact page )
 
 ![Capture d’écran (599)](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/1ff64567-53df-4638-92fd-883c7f0137a6)
 
