@@ -1,4 +1,4 @@
-# Template Integration Documentation
+
 
 ## Step 1: create new project Web like u see in the img
  
