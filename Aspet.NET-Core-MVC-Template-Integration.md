@@ -129,3 +129,8 @@
 
 `<a href="@Url.Action("About", "Home")"> About </a>`
 > @Url.Action([name_function], [Controller_name])
+
+# Result 
+
+![Project 23](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/1d949a83-9980-4eff-a875-b4a6df1855e2)
+
