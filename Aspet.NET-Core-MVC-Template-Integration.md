@@ -92,7 +92,7 @@
 ![Capture d'écran 2024-01-22 180748](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/183565b9-0f94-47d9-a550-b9bddb475805)
 
 
-> the `@RenderBody()` that the element will change depend by URL looks like <router-oultet> in Angular
+> the `@RenderBody()` that the element will change depend by URL looks like `<router-oultet>` in Angular
 
 ![Capture d’écran (604)](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/28e7c6aa-6287-42d9-ae18-810c00df355b)
 
