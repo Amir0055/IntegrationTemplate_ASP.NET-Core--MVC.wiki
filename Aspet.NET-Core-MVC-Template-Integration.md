@@ -80,7 +80,7 @@
 ![Capture d’écran (603)](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/a4ae4ac6-2983-4106-91f2-ff8876b5820a)
 
 
-* know go back to _Layout.cshtml add the js and css u have with the exist one in the file 
+* now go back to _Layout.cshtml add the js and css u have with the exist one in the file 
 
 
 ○ blue : already exist import at the creation of project 
@@ -92,7 +92,7 @@
 ![Capture d'écran 2024-01-22 180748](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/183565b9-0f94-47d9-a550-b9bddb475805)
 
 
-> the `@RenderBody()` that the element will change depend by URL looks like `<router-oultet>` in Angular
+> the `@RenderBody()` that the element will change depend by URL looks like `<router-outlet>` in Angular
 
 ![Capture d’écran (604)](https://github.com/Amir0055/IntegrationTemplate_ASP.NET-Core--MVC/assets/93008466/28e7c6aa-6287-42d9-ae18-810c00df355b)
 
